@@ -1,0 +1,82 @@
+# .gitignore — engine-agnostic starter for game development
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Build output
+/build/
+/bin/
+/obj/
+/dist/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+
+# Archives
+*.zip
+*.tar.gz
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Unity (optional)
+[Ll]ibrary/
+[Tt]emp/
+Obj/
+Build/
+UserSettings/
+*.unityproj
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unitypackage
+
+# Godot (optional)
+.import/
+.export/
+
+# Godot 4
+.godot/
+
+# Godot editor-specific
+.editor/
+
+# Visual Studio
+*.sln
+*.vcxproj*
+
+# macOS
+*.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Logs and debug
+logs/
+*.log
+
+# Builds
+*.exe
+*.apk
+*.app
+*.x86
+*.x86_64
+*.so
+*.dylib
